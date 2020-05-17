@@ -15,12 +15,12 @@ Crown Tracker's API provides a [JWT](https://jwt.io/) mechanism for authenticati
 
 | Endpoint | VERB | Description | Requires authentication? |
 |----------|------|-------------|--------------------------|
-| [`api/v1/users`](#createuser) | `POST` | Create a new regular user | No |
-| [`api/v1/users/profile`](#userprofile) | `GET` | Get user profile by [JWT](https://jwt.io/) | Yes |
-| [`api/v1/users/api/v1/sessions`](#createsession) | `POST` | Create a new session | No |
-| [`api/v1/users/api/v1/incidents`](#createincident) | `POST` | Create a new incident | Yes |
-| [`api/v1/users/api/v1/incidents/:id`](#getincident) | `GET` | Get an incident by `id` | Yes |
-| [`api/v1/users/api/v1/incidents`](#getallincidents) | `GET` | Get all the existing incidents | No |
+| [`api/v1/users`](#create-user) | `POST` | Create a new regular user | No |
+| [`api/v1/users/profile`](#user-profile) | `GET` | Get user profile by [JWT](https://jwt.io/) | Yes |
+| [`api/v1/users/api/v1/sessions`](#create-session) | `POST` | Create a new session | No |
+| [`api/v1/users/api/v1/incidents`](#create-incident) | `POST` | Create a new incident | Yes |
+| [`api/v1/users/api/v1/incidents/:id`](#get-incident) | `GET` | Get an incident by `id` | Yes |
+| [`api/v1/users/api/v1/incidents`](#get-all-incidents) | `GET` | Get all the existing incidents | No |
 
 ### Create User
 
